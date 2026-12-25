@@ -16,7 +16,7 @@
   <rect width="1200" height="245" rx="16" fill="url(#grid)"/>
   <rect width="1200" height="5" rx="2" fill="url(#ac)"/>
   <text x="58" y="72" fill="#34d399" font-family="Consolas, monospace" font-size="13" letter-spacing="2">XILINX VIVADO  •  CLOCKING  •  RTL LAB</text>
-  <text x="58" y="122" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">DCM Clocking & FIFO Lab</text>
-  <text x="58" y="160" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="19">Clocking Wizard (my_DCM) & Top-Level Synchronous Integration</text>
+  <text x="58" y="122" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">DCM Clocking &amp; FIFO Lab</text>
+  <text x="58" y="160" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="19">Clocking Wizard (my_DCM) &amp; Top-Level Synchronous Integration</text>
   <g transform="translate(58, 188)"><rect width="135" height="32" rx="16" fill="#0f2338" stroke="#34d399" stroke-width="1.2"/><text x="67" y="20" text-anchor="middle" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12" font-weight="700">my_DCM IP</text></g><g transform="translate(207, 188)"><rect width="135" height="32" rx="16" fill="#0f2338" stroke="#34d399" stroke-width="1.2"/><text x="67" y="20" text-anchor="middle" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12" font-weight="700">Verilog Top</text></g><g transform="translate(356, 188)"><rect width="187" height="32" rx="16" fill="#0f2338" stroke="#34d399" stroke-width="1.2"/><text x="93" y="20" text-anchor="middle" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12" font-weight="700">Clock Constraints</text></g>
 </svg>
